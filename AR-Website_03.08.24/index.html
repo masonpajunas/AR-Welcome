@@ -1,0 +1,64 @@
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <script src="./mindar/mindar-image-three.prod.js"></script>
+    <script src="./main.js" type="module"></script>
+
+    <link rel="stylesheet" type="text/css" href="styles.css" />
+    <style>
+      html,
+      body {
+        position: relative;
+        margin: 0;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+      }
+    </style>
+  </head>
+  <body>
+    
+    <div class="intro_wrapper">
+      <video
+      class="background"
+      src="imgs/gradient_03.mp4"
+      preload="auto" 
+      autoplay
+      playsinline
+      loop="true"
+      muted="true"
+      style="object-fit: cover"
+    ></video>
+      <div class="intro_container">
+        <p class="p1">
+          This is an augmented reality experience. When prompted, please enable
+          camera access and keep your camera pointed at your card.
+        </p>
+        <button id="startARButton" class="button is--1">Continue</button>
+        <p class="p2">
+          Your privacy is important to us. No data will be collected, sold, shared, or distributed by using this
+          site.
+        </p>
+        <p class="p3 hide">Your experience will begin shortly.</p>
+      </div>
+    </div>
+    <div class="direction_wrapper hide">
+      <p class="direction">Point your camera at your card</p>
+    </div>
+    <div class="post-load">
+      <a
+        href="https://www.daddario.com/wykyk/"
+        target="_blank"
+        class="button is--2 hidden"
+      >
+        Learn More</a
+      >
+      <div id="loading" class="hidden">
+         <div class="button is--3">
+        <img src="imgs/loading icon.pngg" class="loader" />
+        Point your camera at your card
+      </div>
+    </div>
+  </body>
+</html>
